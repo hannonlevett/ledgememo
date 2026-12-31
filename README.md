@@ -4,7 +4,13 @@
 
 LedgeMemo is a small, quiet sticky-note app for instant capture on Windows. When you need to jot down a verification code, a link, or the key points of a call, you should not have to go back to the desktop and create a text file. LedgeMemo keeps a note collapsed into a slim strip at the screen edge; hover or press a hotkey and it is there, ready to type.
 
-> **Beta status:** LedgeMemo is currently in closed beta (release candidate). The in-app name in the current build still shows the internal codename "FloatNote"; the formal name is **LedgeMemo**. This repository hosts downloads, release notes and beta feedback. The source code is not public.
+> **Beta status:** LedgeMemo is currently in beta (release candidate). This repository hosts downloads, release notes and beta feedback. The source code is not public.
+
+![LedgeMemo demo — capture, tuck to the edge, hover to preview](assets/LedgeMemo-Demo.gif)
+
+| Capture with a reminder | Tucked at the edge | Paper & appearance |
+|---|---|---|
+| ![A note with an inline reminder](assets/LedgeMemo-Screenshot-01.png) | ![Notes collapsed into edge preview strips](assets/LedgeMemo-Screenshot-02.png) | ![Appearance settings with six paper presets](assets/LedgeMemo-Screenshot-03.png) |
 
 ## What it does
 
@@ -43,4 +49,4 @@ Notes never leave your computer. There is no account and no sync in the beta. No
 
 ---
 
-Made by **hannonlevett**. LedgeMemo is an independent project, not affiliated with Microsoft.
+Made by **HN Studio** (hannonlevett) — reshaping expression with order and beauty. LedgeMemo is an independent project, not affiliated with Microsoft.
