@@ -1,0 +1,84 @@
+name: Beta feedback
+description: Day-3 feedback form for LedgeMemo beta testers
+title: "[Beta feedback] "
+labels: ["beta-feedback"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing LedgeMemo. Please answer what you can — partial answers are fine.
+        Do not paste real verification codes, passwords or other secrets; mask them.
+  - type: dropdown
+    id: usage
+    attributes:
+      label: What did you actually use it for in the past 3 days?
+      multiple: true
+      options:
+        - Verification codes
+        - Links / snippets from the web
+        - Call notes
+        - Temporary ideas
+        - Other (describe below)
+  - type: dropdown
+    id: speed
+    attributes:
+      label: From wanting to note something to being able to type, how long did it take?
+      options:
+        - Under 1 second
+        - 1–2 seconds
+        - 2–3 seconds
+        - Over 3 seconds
+  - type: input
+    id: false-triggers
+    attributes:
+      label: How many false triggers (note appeared when you did not want it)? In what situation?
+      placeholder: "e.g. 2, both while gaming fullscreen"
+  - type: dropdown
+    id: preview-privacy
+    attributes:
+      label: Did the collapsed preview strip ever worry you about content being seen, or block anything?
+      options:
+        - No
+        - Yes — revealed too much
+        - Yes — blocked something
+        - Both
+  - type: textarea
+    id: reminder-issues
+    attributes:
+      label: Any reminder misreads or missed reminders? Paste the line style that triggered it (masked).
+  - type: input
+    id: paper
+    attributes:
+      label: Which paper texture / font did you end up using? If you never changed it, why?
+  - type: dropdown
+    id: willingness-to-pay
+    attributes:
+      label: If the premium unlock is a one-time purchase, what would you pay?
+      options:
+        - $0 — free version only
+        - $4.99
+        - $5.99
+        - $7.99
+        - $9.99+
+  - type: textarea
+    id: premium-value
+    attributes:
+      label: What would premium need to include to be worth paying for?
+      placeholder: "All paper textures / reminders / texture strength / something else…"
+  - type: dropdown
+    id: keep-using
+    attributes:
+      label: Will you keep using LedgeMemo after the beta?
+      options:
+        - Yes
+        - No
+        - Depends on updates
+  - type: textarea
+    id: top-fix
+    attributes:
+      label: In one sentence — what should we fix first?
+  - type: input
+    id: contact
+    attributes:
+      label: Contact for the free premium code (email or GitHub handle, optional)
+      placeholder: "Only if you are comfortable sharing it here"
