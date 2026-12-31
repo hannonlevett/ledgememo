@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a reproducible problem in LedgeMemo
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: LedgeMemo version (from the release you downloaded)
+      placeholder: "e.g. 1.0.0-rc.2"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display setup
+      placeholder: "e.g. Windows 11 24H2, dual monitor, 150% scaling"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      placeholder: "Steps to reproduce, as exactly as you can"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened?
+    validations:
+      required: true
+  - type: dropdown
+    id: reproducible
+    attributes:
+      label: Can you reproduce it?
+      options:
+        - Every time
+        - Sometimes
+        - Happened once
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or recording (optional — mask any note content first)
